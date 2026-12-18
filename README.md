@@ -1,6 +1,6 @@
 # oss-sources
 
-EzRobot と EzRobot の拡張機能に同梱しているオープンソースソフトウェアのうち、ライセンス（GPL・LGPL・MPL）の条件としてソースコードの提供が必要なものについて、同梱している版のソースコードを公開しています。
+当社製品に同梱しているオープンソースソフトウェアのうち、ライセンス（GPL・LGPL・MPL）の条件としてソースコードの提供が必要なものについて、同梱している版のソースコードを公開しています。
 
 ソースコードは、各リリースの添付ファイル（Assets）からダウンロードしてください。
 
@@ -14,8 +14,8 @@ EzRobot と EzRobot の拡張機能に同梱しているオープンソースソ
 - ソースコードは、各プロジェクトの公開場所から、同梱している版を取得したものです。内容は変更していません。
 - 同梱しているバイナリは、各プロジェクト・配布元がビルドしたものです（FFmpeg は BtbN/FFmpeg-Builds、GCC ランタイムは MSYS2、iTextSharp は NuGet パッケージ、geckodriver は Mozilla）。当社が加えた変更はコード署名だけです。
 - 取得元のリポジトリとコミットは、各フォルダの `SOURCES.md` に記載しています。
-- 同梱しているオープンソースソフトウェアの一覧・著作権表示・ライセンスは、EzRobot の「ライセンス情報」画面で確認できます。
+- 同梱しているオープンソースソフトウェアの一覧・著作権表示・ライセンスは、各製品のライセンス情報で確認できます。
 
 ## English
 
-This repository provides the source code of the open source software bundled with EzRobot and its extensions, where the license (GPL, LGPL or MPL) requires the source code to be made available. Download the source archives from the assets of each release listed above. The sources are unmodified copies of the exact versions we distribute; see `SOURCES.md` in each folder for the upstream repositories and commits.
+This repository provides the source code of the open source software bundled with our products, where the license (GPL, LGPL or MPL) requires the source code to be made available. Download the source archives from the assets of each release listed above. The sources are unmodified copies of the exact versions we distribute; see `SOURCES.md` in each folder for the upstream repositories and commits.
